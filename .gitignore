@@ -1,0 +1,15 @@
+# Arquivos temporários do sistema operacional/editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Configurações locais e segredos
+.env
+.env.*
+!.env.example
+
+# Arquivos temporários de edição
+*.swp
+*.swo
+*~
